@@ -4,8 +4,8 @@
 
 ## 1. Thông tin học viên
 
-- Họ và tên:
-- MSSV:
+- Họ và tên: Nguyễn Quốc Hưng
+- MSSV: 2A202603553
 - Lớp:
 - Email:
 - Link repo bài nộp:
