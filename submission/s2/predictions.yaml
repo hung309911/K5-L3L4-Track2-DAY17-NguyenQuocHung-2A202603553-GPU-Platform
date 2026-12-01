@@ -1,0 +1,18 @@
+# Giả thuyết trước khi đo, ghi với hỗ trợ AI theo yêu cầu của học viên.
+# Speedup so với chạy tuần tự trên laptop này, với cùng 8 worker.
+n_workers: 8
+w1_route_cost:
+  threads: 0.95
+  processes: 2.8
+  async: 1.0
+  why: "Tính toán Python thuần giữ GIL; process có thể dùng nhiều lõi nhưng phải trả chi phí spawn, còn threads và async khó tăng tốc."
+w2_checksum:
+  threads: 2.5
+  processes: 1.5
+  async: 1.0
+  why: "Hashlib có thể nhả GIL khi băm khối lớn; threads chia sẻ bộ nhớ, process chịu thêm chi phí khởi động, async vẫn bị phần tính toán chặn."
+w3_remote_call:
+  threads: 6.5
+  processes: 3.0
+  async: 7.0
+  why: "Các lần gọi chủ yếu chờ socket; threads và async có thể chồng thời gian chờ, còn process tốn thêm chi phí spawn."
