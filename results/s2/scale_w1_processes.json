@@ -1,0 +1,26 @@
+{
+  "w": "w1",
+  "mode": "processes",
+  "seconds": {
+    "1": 2.572649800000363,
+    "2": 1.50017939999816,
+    "4": 1.0947153999950388,
+    "8": 1.2010061999972095
+  },
+  "time": 1796143446.6192856,
+  "fingerprint": {
+    "python": "3.15.2",
+    "os": "Windows 11",
+    "machine": "AMD64",
+    "cpu_count": 16,
+    "node_hash": "1113ca900225",
+    "time": 1796143446.665694,
+    "nvidia_smi": {
+      "name": "NVIDIA GeForce GTX 1650",
+      "driver": "610.62",
+      "memory": "4096 MiB",
+      "uuid_hash": "9dd9e076456b"
+    },
+    "torch": null
+  }
+}
